@@ -1,2 +1,0 @@
-# veb-js
-test
